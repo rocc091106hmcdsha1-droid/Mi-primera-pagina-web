@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - Tienda Re-Retro</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Estilos específicos para servicios */
+        .servicios-hero {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #3a3a3a, #000);
+            color: #fff;
+        }
+
+        .servicios-hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .servicios-hero p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .contacto {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .contacto-item {
+            background-color: #111;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .contacto-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(255,255,255,0.3);
+        }
+
+        .contacto-item h3 {
+            margin-bottom: 10px;
+        }
+
+        .contacto-item p {
+            margin: 5px 0;
+            font-size: 16px;
+            color: #ccc;
+        }
+
+        .contacto-item a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contacto-item a:hover {
+            color: #25D366; /* Verde WhatsApp para enlaces de contacto */
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER / HERO -->
+    <header class="servicios-hero">
+        <h1>Servicios de Atención al Cliente</h1>
+        <p>Estamos aquí para ayudarte en todo lo que necesites</p>
+    </header>
+
+    <!-- SECCIÓN DE CONTACTO / SERVICIO -->
+    <section class="contacto">
+        <div class="contacto-item">
+            <h3>Teléfono de Atención</h3>
+            <p><i class="fa-solid fa-phone"></i> +52 55 1234 5678</p>
+        </div>
+
+        <div class="contacto-item">
+            <h3>WhatsApp</h3>
+            <p><a href="https://wa.me/525512345678" target="_blank"><i class="fa-brands fa-whatsapp"></i> Chatea con nosotros</a></p>
+        </div>
+
+        <div class="contacto-item">
+            <h3>Correo Electrónico</h3>
+            <p><a href="mailto:servicio@elbravo.com"><i class="fa-solid fa-envelope"></i> servicio@ReRetro.com</a></p>
+        </div>
+
+        <div class="contacto-item">
+            <h3>Horario de Atención</h3>
+            <p>Lunes a Viernes: 9:00 AM - 7:00 PM</p>
+            <p>Sábados: 10:00 AM - 4:00 PM</p>
+        </div>
+
+        <div class="contacto-item">
+            <h3>Dirección de la Tienda</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Av. Principal #123, Ciudad, México</p>
+        </div>
+    </section>
+</body>
+</html>

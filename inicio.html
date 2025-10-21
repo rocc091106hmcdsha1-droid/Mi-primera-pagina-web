@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio - Re-Retro</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #3a3a3a, #000);
+      color: #fff;
+    }
+
+    .hero img {
+      max-width: 400px;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+    }
+
+    .productos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px 20px;
+      background-color: #1c1c1c;
+    }
+
+    .producto {
+      background-color: #111;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      width: 200px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .producto img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .producto:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    }
+
+    .producto h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+      color: #fafafa;
+    }
+
+    .producto p {
+      margin: 0;
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    h2.section-title {
+      text-align: center;
+      margin: 40px 0 10px;
+      font-size: 32px;
+      color: #fff;
+    }
+
+    .media {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .media video,
+    .media audio {
+      margin: 10px auto;
+      display: block;
+      border-radius: 8px;
+      border: 2px solid #ffffff;
+    }
+
+    @media (max-width: 768px) {
+      .producto {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Protege con login -->
+  <script>
+    if (localStorage.getItem("logueado") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+
+  <!-- Header / Hero -->
+  <header class="hero">
+    <h1>Bienvenido a Re-Retro</h1>
+    <p>La mejor tienda de Discos, Ropa Retro y Estilo Urbano</p>
+    <img src="imagenes/ropa1.jpg" alt="Ropa vintage y urbana" />
+  </header>
+
+  <!-- Navegación -->
+  <nav class="menu-principal" aria-label="Menú principal">
+    <ul>
+      <li><a href="inicio.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="ropa.html">Ropa</a></li>
+      <li><a href="vinilos.html">Vinilos</a></li>
+      <li><a href="mapas.html">Ubicación</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Sección de Productos -->
+  <h2 class="section-title">Nuestros Productos Destacados</h2>
+  <section class="productos">
+    <div class="producto">
+      <img src="imagenes/vinilo1.jpg" alt="Vinilo Michael Jackson" />
+      <h3>Michael Jackson</h3>
+      <p>$499 MXN</p>
+    </div>
+    <div class="producto">
+      <img src="imagenes/chamarra1.jpg" alt="Chamarra C.R.O" />
+      <h3>Chamarra C.R.O</h3>
+      <p>$899 MXN</p>
+    </div>
+    <div class="producto">
+      <img src="imagenes/disco1.jpg" alt="Disco 2Pac" />
+      <h3>2Pac</h3>
+      <p>$349 MXN</p>
+    </div>
+    <div class="producto">
+      <img src="imagenes/vinilo2.jpg" alt="Vinilo El Tri" />
+      <h3>El Tri</h3>
+      <p>$399 MXN</p>
+    </div>
+    <div class="producto">
+      <img src="imagenes/chamarra2.jpg" alt="Chamarra The Weekend" />
+      <h3>The Weekend</h3>
+      <p>$799 MXN</p>
+    </div>
+  </section>
+
+  <!-- Video y Música -->
+  <div class="media">
+    <video width="300" muted autoplay loop>
+      <source src="videos/vinilo.mp4" type="video/mp4" />
+      Tu navegador no soporta el video.
+    </video>
+    <audio controls autoplay loop>
+      <source src="audios/musica.mp3" type="audio/mp3" />
+      Tu navegador no soporta el audio.
+    </audio>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="contenedor">
+      <!-- Redes Sociales -->
+      <ul class="redes-sociales">
+        <li><a href="https://www.instagram.com/ttvchr?igsh=Z3hwaHNkcHJlbDB1" class="instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+        <li><a href="https://www.tiktok.com/@ccrocraxcker?_t=ZS-8zz1SMcwfju&_r=1" class="tiktok" target="_blank"><i class="fa-brands fa-tiktok"></i></a></li>
+        <li><a href="https://wa.me/qr/T22FA3LHI6JBJ1" class="whatsapp" target="_blank"><i class="fa-brands fa-whatsapp"></i></a></li>
+        <li><a href="#" class="discord"><i class="fa-brands fa-discord"></i></a></li>
+      </ul>
+
+      <!-- Contacto -->
+      <div class="info-footer">
+        <p>© 2025 Re-Retro - Tienda de Discos y Ropa Vintage</p>
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:cyrodriguezc1@gmail.com">cyrodriguezc1@gmail.com</a></p>
+        <p><i class="fa-solid fa-phone"></i> +54 9 11 2345 6789</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

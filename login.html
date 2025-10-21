@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión - Re-Retro</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="login-box">
+    <h2>Iniciar sesión</h2>
+
+    <input id="usuario" type="text" placeholder="Usuario" required><br>
+    <input id="contrasena" type="password" placeholder="Contraseña" required><br>
+    <button onclick="validar()">Entrar</button>
+
+    <p id="mensaje"></p>
+  </div>
+
+  <script>
+    function validar() {
+      const usuario = document.getElementById("usuario").value.trim();
+      const contrasena = document.getElementById("contrasena").value.trim();
+      const mensaje = document.getElementById("mensaje");
+
+      // Verifica usuario y contraseña correctos
+      if (usuario === "christopher" && contrasena === "1234") {
+        // Guardar sesión en localStorage
+        localStorage.setItem("logueado", "true");
+
+        // Redirigir a la página principal
+        window.location.href = "index.html";
+      } else {
+        // Mostrar mensaje de error
+        mensaje.textContent = "Usuario o contraseña incorrectos";
+        mensaje.style.color = "red";
+      }
+    }
+  </script>
+</body>
+</html>

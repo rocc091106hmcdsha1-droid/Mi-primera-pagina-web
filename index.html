@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Re-Retro - Vinilos, Discos y Ropa Vintage</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <script>
+    // Verificación de sesión
+    if (localStorage.getItem("logueado") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Re-Retro</h1>
+    <p>Discos de vinilo, moda retro y cultura vintage</p>
+  </header>
+
+  <!-- MENÚ PRINCIPAL -->
+  <nav class="menu-principal" aria-label="Menú principal">
+    <ul>
+      <li><a href="inicio.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="ropa.html">Ropa</a></li>
+      <li><a href="vinilos.html">Vinilos</a></li>
+      <li><a href="mapas.html">Ubicación</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- MAIN -->
+  <main>
+    <section class="hero">
+      <img src="imagenes/images.png" alt="Logo de Re-Retro" class="logo">
+      <h2>Bienvenido a Re-Retro</h2>
+      <p>Descubre lo mejor en discos de vinilo, ropa vintage y cultura retro.</p>
+      <a href="Ver Productos.html" class="btn">Ver Productos</a>
+    </section>
+
+    <!-- Video y Música -->
+    <section style="margin-top: 40px; text-align: center;">
+      <video width="300" muted loop autoplay>
+        <source src="videos/vinilo.mp4" type="video/mp4">
+        Tu navegador no soporta el video.
+      </video>
+
+      <div style="margin-top: 20px;">
+        <audio src="audios/musica.mp3" controls autoplay loop>
+          Tu navegador no soporta el audio.
+        </audio>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="contenedor">
+      <!-- Redes Sociales -->
+      <ul class="redes-sociales">
+        <li><a href="https://www.instagram.com/ttvchr?igsh=Z3hwaHNkcHJlbDB1" class="instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+        <li><a href="https://www.tiktok.com/@ccrocraxcker?_t=ZS-8zz1SMcwfju&_r=1" class="tiktok" target="_blank"><i class="fa-brands fa-tiktok"></i></a></li>
+        <li><a href="https://wa.me/qr/T22FA3LHI6JBJ1" class="whatsapp" target="_blank"><i class="fa-brands fa-whatsapp"></i></a></li>
+        <li><a href="#" class="discord"><i class="fa-brands fa-discord"></i></a></li>
+      </ul>
+
+      <!-- Información de contacto -->
+      <div class="info-footer">
+        <p>© 2025 Re-Retro - Discos, Vinilos y Moda Retro</p>
+        <p>
+          <i class="fa-solid fa-envelope"></i>
+          <a href="mailto:cyrodriguezc1@gmail.com" target="_blank" rel="noopener noreferrer">cyrodriguezc1@gmail.com</a>
+        </p>
+        <p><i class="fa-solid fa-phone"></i> +54 9 11 2345 6789</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
